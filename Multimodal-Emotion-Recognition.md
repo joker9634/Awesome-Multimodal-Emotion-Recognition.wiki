@@ -1,5 +1,6 @@
 # Overviews
 1. [Survey on Multimodal Emotion Recognition](https://www.bing.com/ck/a?!&&p=f0d38a3421e61c04JmltdHM9MTcyMTc3OTIwMCZpZ3VpZD0yMzQxNWNiMy1mOWEzLTY2MjktMDI3My00OGE4ZjhlOTY3NDUmaW5zaWQ9NTMxMw&ptn=3&ver=2&hsh=3&fclid=23415cb3-f9a3-6629-0273-48a8f8e96745&psq=%e5%a4%9a%e6%a8%a1%e6%80%81%e6%83%85%e7%bb%aa%e8%af%86%e5%88%ab&u=a1aHR0cHM6Ly9uYXR1cmUuc3d1bi5lZHUuY24vY2gvcmVhZGVyL3ZpZXdfYWJzdHJhY3QuYXNweD9mbGFnPTEmZmlsZV9ubz0yMDIxMTEwOTAwMg&ntb=1)
+1. [A review of multimodal emotion recognition from datasets, preprocessing, features, and fusion methods](https://doi.org/10.1016/j.neucom.2023.126866)
 
 # Multimodal information extraction
 1. [Multi-round conversation emotion recognition based on RoBERTa model](https://kns.cnki.net/kcms2/article/abstract?v=kHMw6kznbppIIq6JKX0jB2z9wA3K8jXkrSaLndRWMJvsVR0deCazJ77sOYqmKlv_waFU80Vuj2w32lJk_mUkFw3yQAlbC7jLLgXIiBrLvTnIANqA6N-MWIZtPlVyfpECqMWikLRCCSA4vtBI7Nd4gPwjOe-wAmxnlxK6gZIwgFebRmDqzMx3_2GkwQ8WUqfaloM9fC49z1I=&uniplatform=NZKPT&language=CHS)
@@ -9,7 +10,11 @@
 1. [The Multim odal Emotion Recognition Research Based on IEMOCAP](https://kns.cnki.net/kcms2/article/abstract?v=kHMw6kznbppc28y8HJXxi4hn4IkbF1_qYEdFDdcdLD8NpkP6fnX2XHuQwoltKpv_r8T0-lydVodqmxYCKY2fH5WCc25JgcupMn4wzzaDOdIIK-AX07rFJP-zTBER9BI_wklmKYad3_5Kwndubtgxgsak2HRtED4vhBkJByrLrys_FblMU-ohU3dh6kcXJDUQ_wLmIuAwLy4=&uniplatform=NZKPT&language=CHS)
 1. [Research on Emotion Recognition in Conversation Based on Multimodal Information Fusion](https://kns.cnki.net/kcms2/article/abstract?v=kHMw6kznbpraORPPRgZMBeZs9behNXUPIaDHRsFwroblFLZM9BJ1ayz6JZnwT0tqspAvptbAtm45XKE5ffaRIr6_6c9endIZ1gC3DTcTjG-VSzO77x1sKHAL4pc62PEvf8ifmuOeyohjGLUB95pZv6YpcKRb_2rXBKk8msT38UmvdtXncFqKbiWcUc1BL546o1o-9o3M_IU=&uniplatform=NZKPT&language=CHS)
 1. [Multi-modal Emotion Recognition Based on Hypergraph](https://kns.cnki.net/kcms2/article/abstract?v=kHMw6kznbprbsXJ6gIwL9a6qel_YOP7zlQK-MhQUnlzTl8MmrsEsTfCXb4BFOORwu1hIu5sVtAlm7cmJwRl6sayHe5xYTjL8sI6beWfv66eak8Lt2n8JioigKkADBeX79gwj9hl5u5WUwV4dMo7RLIaiVQVZ7Zqmv3x5i0zIPMtwYtRB1BgqvyYpl6ORs6F07Yo_9ZQy6E8=&uniplatform=NZKPT&language=CHS)
-1. 
+1. [Revisiting Disentanglement and Fusion on Modality and Context in Conversational Multimodal Emotion Recognition ](https://doi.org/10.1145/3581783.3612053)
+1. [Multi-Label Multimodal Emotion Recognition With Transformer-Based Fusion and Emotion-Level Representation Learning](https://doi.org/10.1109/ACCESS.2023.3244390)
+1. [Exploiting Modality-Invariant Feature for Robust Multimodal Emotion Recognition with Missing Modalities](https://doi.org/10.1109/ICASSP49357.2023.10095836)
+[Multimodal Emotion Recognition Based on Cascaded Multichannel and Hierarchical Fusion](https://doi.org/10.1155/2023/9645611)
+1. [Interpretable multimodal emotion recognition using hybrid fusion of speech and image data](https://link.springer.com/article/10.1007/s11042-023-16443-1)
 
 
 
@@ -21,7 +26,7 @@
 1. [Multimodal conversation emotion recognition based on clustering and group normalization](https://kns.cnki.net/kcms2/article/abstract?v=kHMw6kznbpp69Cm-aRYGNWFfDogZGk3jOlji5lufM2zutkwOb2GOgyzQb--VLLlBbvJgQxoB7fnjZAu_BbS9D5BCR4_SkiBKQH4_bzkaEdnKZ4jPvMNZBd_3IfyKhdrUNGz7rdEXzNIvdGvsdrW6XIotfcQge-Pc4bsSI3pSMOERFCzQG279KNdnOfef3QzK&uniplatform=NZKPT&language=CHS)
 1. [Research on key technology of multi⁃modal emotion recognition based on RoBERTa](https://kns.cnki.net/kcms2/article/abstract?v=kHMw6kznbpqhOuo6c0mJquQQAeCBzbmD6h41lVcdFFD8uVI7iy_drgNgsgxiU7G8aZpEA-gDM8Qa9dl1aavjRqdc05CMPfTYI13prThttUTfUOrQxMJKYHGLDYd-eOg1NyBzlgqBve4CBJMIHujaEzyAn3tRd59yB0-eKOMxzdL2stiHi2lsMBta1kC7qYxdiJTRDXnV4SQ=&uniplatform=NZKPT&language=CHS)
 1. [Emotion recognition based on multimodal fusion](https://kns.cnki.net/kcms2/article/abstract?v=kHMw6kznbpo6SDLFyR65IUKq9IoHtmjI_bDPuuO9htsMnfSFlMvggBq7UCrGogRAHrECx4xrr_pRdRKojKGkhkw1vCrDkXGjhfRCb924JnhFehj2chWi50AplmtngvNlSpleHkmSfAGk0R73wIpFjQ==&uniplatform=NZKPT&language=CHS)
-1. 
-1. 
-1. 
-1. 
+1. [Revisiting Disentanglement and Fusion on Modality and Context in Conversational Multimodal Emotion Recognition](https://doi.org/10.1145/3581783.3612053)
+1. [Deep Imbalanced Learning for Multimodal Emotion Recognition in Conversations](https://doi.org/10.48550/arXiv.2312.06337)
+1. [Multimodal Emotion Recognition Based on Cascaded Multichannel and Hierarchical Fusion](https://doi.org/10.1155/2023/9645611)
+1. [Self-adaptive Context and Modal-interaction Modeling For Multimodal Emotion Recognition](https://doi.org/10.18653/v1/2023.findings-acl.390)
