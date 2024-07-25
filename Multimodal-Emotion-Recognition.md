@@ -2,6 +2,9 @@
 1. [Survey on Multimodal Emotion Recognition](https://www.bing.com/ck/a?!&&p=f0d38a3421e61c04JmltdHM9MTcyMTc3OTIwMCZpZ3VpZD0yMzQxNWNiMy1mOWEzLTY2MjktMDI3My00OGE4ZjhlOTY3NDUmaW5zaWQ9NTMxMw&ptn=3&ver=2&hsh=3&fclid=23415cb3-f9a3-6629-0273-48a8f8e96745&psq=%e5%a4%9a%e6%a8%a1%e6%80%81%e6%83%85%e7%bb%aa%e8%af%86%e5%88%ab&u=a1aHR0cHM6Ly9uYXR1cmUuc3d1bi5lZHUuY24vY2gvcmVhZGVyL3ZpZXdfYWJzdHJhY3QuYXNweD9mbGFnPTEmZmlsZV9ubz0yMDIxMTEwOTAwMg&ntb=1)
 
 # Multimodal information extraction
- 1. [Multi-round conversation emotion recognition based on RoBERTa model](https://kns.cnki.net/kcms2/article/abstract?v=kHMw6kznbpqxle3NKQ6rmV6wol33Nf8oBlI9KTbyfiHNsBgeLq3qlayf03MnRcNwILzLrzMmpEbjoF_04_ip9f8uyrs9AQe0OzA573A9fe1SDkKg1g3R5E9_yL3ZCxrecRK6uli12hn5tG7BtxRSnnrgcCNr0pBd1YBq1MOGeZOShO0sWMhUd7eISBJlCV2BMmFS379rXr0=&uniplatform=NZKPT&language=CHS) 
- 1. [Multi-modal temporal-aware DAG for emotion recognition in conversation](https://kns.cnki.net/kcms2/article/abstract?v=kHMw6kznbpqKDDspTQUR-hOQbPVlYwz9IJOY7PKaluzeAq-uZ5mJRF5oI44r_4_TXng-d0l-_4Y6mT9ZIXS3xt_r3XBrtfR9UoKfRLcKU8p0i_A4DEhS8Zr9z_Nv-BsFSjgmU2vli5iZ2a2qkvn5xDV-mnruL3s6iKu67tvrs0Es584GWXRr7_VAe2STX6E_DyFs4Or2rFM=&uniplatform=NZKPT&language=CHS)
- 1. [Listening and speaking knowledge fusion network for multi-modal emotion recognition in conversation](https://kns.cnki.net/kcms2/article/abstract?v=kHMw6kznbprAZA-HLzaCFTKTXY6CVOEXIXXydzEDsTps70pEesCM_tVpkSHKFsVmQ7JB7B5VOphxx65Sg3_UCIchIZabdzsA9WT-e1edRcSoHKkwjdVHhEn6NDWZOa6A-OS0Ad9gcC8-45JJkLhM6dJySJ6RibmbSACRFGivq6mCtl_JcS0Yo7VfU-9CFoWimStTJ6LirPA=&uniplatform=NZKPT&language=CHS)
+1. [Multi-round conversation emotion recognition based on RoBERTa model](10.15923/j.cnki.cn22-1382/t.2023.6.12)
+1. 
+1. [Research on Emotion Recognition in Conversation Based on Multimodal Information Fusion](10.27661/d.cnki.gzhnu.2023.002357)
+
+# Emotion recognition
+ 1. 
