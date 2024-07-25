@@ -3,7 +3,7 @@
 
 # Multimodal information extraction
 1. [Multi-round conversation emotion recognition based on RoBERTa model](10.15923/j.cnki.cn22-1382/t.2023.6.12)
-1. 
+1. [aaa](https://blog.csdn.net/weixin_43606515/article/details/124527837)
 1. [Research on Emotion Recognition in Conversation Based on Multimodal Information Fusion](10.27661/d.cnki.gzhnu.2023.002357)
 
 # Emotion recognition
